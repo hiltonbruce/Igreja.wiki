@@ -5,7 +5,7 @@ A princípio a aplicação foi desenvolvida para funcionar a partir de um servid
 
 ## Pré-Requisito  
 Deve ser instalado a biblioteca php-db pertencente a Pear, comando apt-get install php-db (no Debian e derivados), para conexão do Banco de Dados  
-O arquivo "func_class/constantes.bkp.php" e um exemplo de configuração básica de algumas variáveis
+O arquivo "func_class/constantes.bkp.php" e um exemplo de configuração básica de algumas variáveis e você deve usá-lo para para criar outro no mesmo local, configurando de acordo com seu sistema, salvando como "constantes.php"
    * A constante DBUSER é o usuário de acesso ao banco de dados  
 
 
