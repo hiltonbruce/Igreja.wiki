@@ -1,0 +1,3 @@
+Na pasta img/, temos os arquivos de imagem em jpg, e como exemplo temos cartao_feminino.xcf podendo ser utilizado como modelo para todos que devem ser nomeado como: 
+* cartao_feminino.jpg
+*
