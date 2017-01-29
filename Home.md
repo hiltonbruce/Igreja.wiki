@@ -1,1 +1,1 @@
-Welcome to the Igreja wiki!
+Bem vindo a Igreja wiki!
