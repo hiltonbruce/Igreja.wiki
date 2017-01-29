@@ -5,7 +5,7 @@ A princípio a aplicação foi desenvolvida para funcionar a partir de um servid
 
 ## Pré-Requisito  
 Deve ser instalado a biblioteca php-db pertencente a Pear, para conexão do Banco de Dados  
-O arquivo "func_class/constantes.bkp.php" e um exemplo de configuração básica de algumas variáveis  
+O arquivo "func_class/constantes.bkp.php" e um exemplo de configuração básica de algumas variáveis
    * A constante DBUSER é o usuário de acesso ao banco de dados  
 
 
