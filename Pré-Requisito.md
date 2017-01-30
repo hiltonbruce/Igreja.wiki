@@ -9,4 +9,5 @@ O arquivo "func_class/constantes.bkp.php" e um exemplo de configuração básica
 * PROVCONVENCAO -Percentual que será provisionado de todas as contribuições, exemplo 0.1 (10%), exceto missões e receitas não operacionais, destinado a convenção estadual, valor zero para não ter o provisionamento;
 * DESPCONVENCAO - Código da conta de despesa da provisão da Convenção estadual;  
 
-Com o script Banco/BD_Install_[Ano]_[mês]_[dia].php você poderá criar o banco de dados e também o usuário 111.111.111-11 e senha 123, como usuário "desenvolvedor"
+Com o script Banco/BD_Install_[Ano]_[mês]_[dia].php você poderá criar o banco de dados e também o usuário 111.111.111-11 e senha 123, como usuário "desenvolvedor".  
+As pastas "Igreja/img_membros/" e "Igreja/Banco/" devem ter permissão de escrita para o Apache(www-data).
