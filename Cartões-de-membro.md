@@ -6,4 +6,4 @@ Na pasta img/, temos os arquivos de imagem em jpg, e como exemplo temos cartao_f
 * cartao_evagelista.jpg
 * cartao_pastor.jpg
 
-![Cartão Feminino](https://drive.google.com/file/d/0B8kQsh3hc309OXcxSFZEX01scmc/view)
+![Cartão Feminino](https://lh6.googleusercontent.com/8chY5pwCwCyorYf-ij988e9aUU3lDDOo7rEdncmu4xLEknBulRpVqT5mfxjzKVLmYpXb5PEM=w1600-h638)
