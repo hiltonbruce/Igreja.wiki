@@ -5,4 +5,5 @@ Na pasta img/, temos os arquivos de imagem em jpg, e como exemplo temos cartao_f
 * cartao_presbitero.jpg
 * cartao_evagelista.jpg
 * cartao_pastor.jpg
-![Cartão Modelo Feminino](https://drive.google.com/open?id=0B8kQsh3hc309OXcxSFZEX01scmc)
+
+![Cartão Modelo Feminino](https://drive.google.com/file/d/0B8kQsh3hc309OXcxSFZEX01scmc/view?usp=sharing)
