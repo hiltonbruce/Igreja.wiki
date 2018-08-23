@@ -13,4 +13,4 @@ Com o script Banco/BD_Install_[Ano]_[mês]_[dia].php você poderá criar o banco
 As pastas "Igreja/img_membros/" e "Igreja/Banco/" devem ter permissão de escrita para o Apache(www-data).
 
 <strong>Formatação de datas em português:</strong><br />
-É utilizado a função **setlocale** e caso não funcione em seu ambiente,verifique em seu sistema se está ativo o ISO-8859-1, que é o utilizado hoje atualmente neste sistema, logo em ambiente **Debian**,como **root**, você deverá remover comentário da linha, no arquivo '/etc/locale.gen', relativo a 'pt_PT.ISO-8859-1' e para ativar imediatamente, após salvo, execute, também como **root**, o comando **locale-gen** e **service apache2 restart**.
+É utilizado a função **setlocale** e caso não funcione em seu ambiente,verifique em seu sistema, se está ativo o ISO-8859-1, que é o utilizado hoje atualmente neste sistema, logo em ambiente **Debian**,como **root**, você deverá remover comentário da linha, no arquivo '/etc/locale.gen', relativo a 'pt_PT.ISO-8859-1' e para ativar imediatamente, após salvo, execute, também como **root**, o comando **locale-gen** e **service apache2 restart**.
