@@ -8,6 +8,10 @@ PHPMyAdmin ->  apt-get install phpmyadmin (opcional)
 Cria Banco de Dados
 mysql -u root -p
 mysql> CREATE DATABASE assembleia;
+mysql> CREATE USER 'igreja'@'localhost' IDENTIFIED BY 'SuaSenha';
+GRANT CREATE,DELETE,INSERT,SELECT,UPDATE ON assembleia.* TO igreja@localhost;
+GRANT DROP ON assembleia.transcheck TO igreja@localhost;
+
 mysql> quit;
 mysql -u root -p assembleia < assembleia/Banco/BD_Install_2017_01_28.sql
 
