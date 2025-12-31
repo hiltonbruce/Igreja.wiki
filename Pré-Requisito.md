@@ -2,7 +2,7 @@ Deve ser instalada a biblioteca php-db pertencente a Pear, comando apt-get insta
 
 ~~~
 Por se tratar de uma versão antiga do PHP (5.6), não há mais suporte, acrescentei a biblioteca php-db, 
-ela está "zipada" na pasta Banco (DB.zip), para instalação no ecossistema do XAMPP, deve se descompactada 
+ela está "zipada" na pasta Banco (DB.zip), para instalação no ecossistema do XAMPP, deve ser descompactada 
 dentro da pasta php/pear.
 ~~~
 
